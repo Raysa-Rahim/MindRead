@@ -92,7 +92,7 @@ Follow these steps to run MindRead on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone (https://github.com/Raysa-Rahim/MindRead)
 ```
 
 ### 2. Navigate to the Project Folder
